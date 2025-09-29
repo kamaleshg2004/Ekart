@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Detail - Ekart</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar">
+    <div class="logo">Ekart</div>
+    <div class="search-bar">
+      <input type="text" placeholder="Search for products, brands and more">
+      <button>Search</button>
+    </div>
+    <div class="nav-links">
+      <a href="#">Login</a>
+      <a href="#">More</a>
+      <a href="#">Cart</a>
+    </div>
+  </nav>
+
+  <!-- ===== PRODUCT DETAIL ===== -->
+  <section class="product-detail">
+    <div class="product-container">
+
+      <!-- Product Images -->
+      <div class="product-images">
+        <img src="./imgaes/iphone14.jpg" alt="Product Image" class="main-img">
+        <div class="thumbs">
+          <img src="./imgaes/iphone14.jpg" alt="Thumb 1">
+          <img src="./imgaes/iphonethumb2.webp" alt="Thumb 2">
+          <img src="./imgaes/thumb3.jpg" alt="Thumb 3">
+        </div>
+      </div>
+
+      <!-- Product Info -->
+      <div class="product-info">
+        <h1>Apple iPhone 14 Pro Max</h1>
+        <p class="price">₹1,29,900 <span class="old-price">₹1,49,900</span> <span class="discount">13% off</span></p>
+        <p class="description">
+          Experience the latest Apple iPhone 14 Pro Max with A16 Bionic chip, 6.7-inch Super Retina XDR display, advanced camera system, and long-lasting battery life.
+        </p>
+
+        <div class="quantity-section">
+          <label for="quantity">Quantity:</label>
+          <input type="number" id="quantity" value="1" min="1">
+        </div>
+
+        <div class="action-buttons">
+          <button class="add-to-cart">Add to Cart</button>
+          <button class="buy-now">Buy Now</button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+</body>
+</html>
